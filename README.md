@@ -19,6 +19,4 @@ This project applies Facebook Prophet for time series forecasting and uses Optun
 - Improved forecast accuracy after hyperparameter tuning
 - Demonstrated the impact of parameter optimization on forecasting
 
----
 
-Feel free to ⭐ the repo if you find it useful!
