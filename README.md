@@ -1,22 +1,27 @@
-# Advanced Time Series Forecasting with Prophet + Optuna Hyperparameter Optimization
+Advanced Time-Series Forecasting with Prophet + Optuna
+================================================================================
 
-This project applies Facebook Prophet for time series forecasting and uses Optuna for tuning Prophet hyperparameters to improve forecasting accuracy.
+What this project contains
+- `forecast_prophet_optuna.py` : a runnable Python script that demonstrates:
+    - loading time series (`ds`,`y`) from example_data.csv or your own data.csv
+    - hyperparameter optimization with Optuna (changepoint_prior_scale, seasonality_prior_scale, seasonality_mode)
+    - fitting Prophet with best params and plotting results
+- `example_data.csv` : small sample daily series
+- `requirements.txt` : packages to install
+- `LICENSE` : MIT
 
-## Features
-- Time series forecasting using Prophet
-- Optuna-based hyperparameter optimization
-- Model evaluation with MAPE, RMSE, MAE
-- Dataset preprocessing & visualization
-
-## How to Run
-1. Clone the repository
-2. Install dependencies:
+How to run
+1. (Optional) Create and activate a Python venv
+2. Install requirements:
+   ```
    pip install -r requirements.txt
+   ```
 3. Run:
-   python prophet_optuna_project.py
+   ```
+   python forecast_prophet_optuna.py
+   ```
+   If you want to use your own data, place a `data.csv` file in the same folder with columns `ds` (YYYY-MM-DD) and `y`.
 
-## Results
-- Improved forecast accuracy after hyperparameter tuning
-- Demonstrated the impact of parameter optimization on forecasting
-
-
+Notes
+- This script uses Prophet (also known as `prophet`) and Optuna for Bayesian hyperparameter search.
+- For larger datasets, increase `n_trials` in the script and consider running on a machine with sufficient memory/CPU.
